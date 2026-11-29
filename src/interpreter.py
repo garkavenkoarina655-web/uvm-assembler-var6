@@ -153,7 +153,7 @@ def execute(
         elif op == "store_mem":
             _exec_store_mem(memory, instr)
         elif op == "lt":
-            pass
+            _exec_lt(memory, instr)
 
 
 def _exec_load_const(
@@ -208,6 +208,34 @@ def _exec_store_mem(
     _check_addr(dst)
 
     memory[dst] = memory[addr_src]
+
+
+
+def _exec_lt(
+    memory: list[int], instr: dict[str, Any]
+) -> None:
+    """Выполняет lt (меньше).
+
+    left = memory[C]
+    right = memory[memory[E] + B]
+    memory[D] = 1 если left < right, иначе 0.
+    """
+    offset = instr["B"]
+    addr_left = instr["C"]
+    addr_dst = instr["D"]
+    addr_base = instr["E"]
+
+    _check_addr(addr_left)
+    _check_addr(addr_dst)
+    _check_addr(addr_base)
+
+    left = memory[addr_left]
+    base = memory[addr_base]
+    right_addr = base + offset
+    _check_addr(right_addr)
+    right = memory[right_addr]
+
+    memory[addr_dst] = 1 if left < right else 0
 
 
 def _check_addr(addr: int) -> None:
