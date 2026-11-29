@@ -1,13 +1,48 @@
 [
-  {"op": "load_const", "const": 5, "addr": 50},
-  {"op": "load_const", "const": 10, "addr": 60},
-  {"op": "load_const", "const": 60, "addr": 70},
-
-  {"op": "lt", "offset": 0, "addr_left": 50, "addr_dst": 80, "addr_right_base": 70},
-
-  {"op": "load_const", "const": 15, "addr": 51},
-  {"op": "lt", "offset": 0, "addr_left": 51, "addr_dst": 81, "addr_right_base": 70},
-
-  {"op": "load_const", "const": 10, "addr": 52},
-  {"op": "lt", "offset": 0, "addr_left": 52, "addr_dst": 82, "addr_right_base": 70}
+  {
+    "op": "load_const",
+    "const": 5,
+    "addr": 50
+  },
+  {
+    "op": "load_const",
+    "const": 10,
+    "addr": 60
+  },
+  {
+    "op": "load_const",
+    "const": 60,
+    "addr": 70
+  },
+  {
+    "op": "lt",
+    "offset": 0,
+    "addr_left": 50,
+    "addr_dst": 80,
+    "addr_right_base": 70
+  },
+  {
+    "op": "load_const",
+    "const": 15,
+    "addr": 51
+  },
+  {
+    "op": "lt",
+    "offset": 0,
+    "addr_left": 51,
+    "addr_dst": 81,
+    "addr_right_base": 70
+  },
+  {
+    "op": "load_const",
+    "const": 10,
+    "addr": 52
+  },
+  {
+    "op": "lt",
+    "offset": 0,
+    "addr_left": 52,
+    "addr_dst": 82,
+    "addr_right_base": 70
+  }
 ]

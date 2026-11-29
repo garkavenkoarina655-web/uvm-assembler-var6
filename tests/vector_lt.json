@@ -1,0 +1,177 @@
+[
+  {
+    "op": "load_const",
+    "const": 3,
+    "addr": 100
+  },
+  {
+    "op": "load_const",
+    "const": 8,
+    "addr": 101
+  },
+  {
+    "op": "load_const",
+    "const": 1,
+    "addr": 102
+  },
+  {
+    "op": "load_const",
+    "const": 15,
+    "addr": 103
+  },
+  {
+    "op": "load_const",
+    "const": 7,
+    "addr": 104
+  },
+  {
+    "op": "load_const",
+    "const": 0,
+    "addr": 105
+  },
+  {
+    "op": "load_const",
+    "const": 12,
+    "addr": 106
+  },
+  {
+    "op": "load_const",
+    "const": 9,
+    "addr": 107
+  },
+  {
+    "op": "load_const",
+    "const": 4,
+    "addr": 108
+  },
+  {
+    "op": "load_const",
+    "const": 20,
+    "addr": 109
+  },
+  {
+    "op": "load_const",
+    "const": 5,
+    "addr": 200
+  },
+  {
+    "op": "load_const",
+    "const": 2,
+    "addr": 201
+  },
+  {
+    "op": "load_const",
+    "const": 10,
+    "addr": 202
+  },
+  {
+    "op": "load_const",
+    "const": 15,
+    "addr": 203
+  },
+  {
+    "op": "load_const",
+    "const": 6,
+    "addr": 204
+  },
+  {
+    "op": "load_const",
+    "const": 1,
+    "addr": 205
+  },
+  {
+    "op": "load_const",
+    "const": 12,
+    "addr": 206
+  },
+  {
+    "op": "load_const",
+    "const": 11,
+    "addr": 207
+  },
+  {
+    "op": "load_const",
+    "const": 4,
+    "addr": 208
+  },
+  {
+    "op": "load_const",
+    "const": 18,
+    "addr": 209
+  },
+  {
+    "op": "load_const",
+    "const": 200,
+    "addr": 50
+  },
+  {
+    "op": "lt",
+    "offset": 0,
+    "addr_left": 100,
+    "addr_dst": 100,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 1,
+    "addr_left": 101,
+    "addr_dst": 101,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 2,
+    "addr_left": 102,
+    "addr_dst": 102,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 3,
+    "addr_left": 103,
+    "addr_dst": 103,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 4,
+    "addr_left": 104,
+    "addr_dst": 104,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 5,
+    "addr_left": 105,
+    "addr_dst": 105,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 6,
+    "addr_left": 106,
+    "addr_dst": 106,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 7,
+    "addr_left": 107,
+    "addr_dst": 107,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 8,
+    "addr_left": 108,
+    "addr_dst": 108,
+    "addr_right_base": 50
+  },
+  {
+    "op": "lt",
+    "offset": 9,
+    "addr_left": 109,
+    "addr_dst": 109,
+    "addr_right_base": 50
+  }
+]
