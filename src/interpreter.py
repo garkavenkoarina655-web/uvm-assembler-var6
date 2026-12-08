@@ -12,6 +12,10 @@ from typing import Any
 
 MEMORY_SIZE = 1024
 
+OP_LOAD_CONST = 2
+OP_LOAD_MEM = 14
+OP_STORE_MEM = 6
+OP_LT = 11
 
 def decode_instruction(
     data: bytes, offset: int
@@ -31,13 +35,13 @@ def decode_instruction(
     first = data[offset]
     opcode = first & 0x0F
 
-    if opcode == 2:
+    if opcode == OP_LOAD_CONST:
         return _decode_load_const(data, offset)
-    if opcode == 14:
+    if opcode == OP_LOAD_MEM:
         return _decode_load_mem(data, offset)
-    if opcode == 6:
+    if opcode == OP_STORE_MEM:
         return _decode_store_mem(data, offset)
-    if opcode == 11:
+    if opcode == OP_LT:
         return _decode_lt(data, offset)
 
     raise ValueError(
